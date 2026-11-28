@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.zbh.handsfreeclone",
-  "versionCode": 68,
-  "versionName": "1.5.37",
-  "publishedAt": "2026-11-27T01:40:00Z",
-  "changelog": "抢购拥堵取证字段补强（不改任何判定逻辑）：会话开始行新增版本号与绝对时间，单份日志即可自证版本；按钮观测补充完整 16 点采样与核心彩色计数，用于区分“按钮真灰”与“无障碍树陈旧导致颜色未知”；按钮授权拒绝行补充否决原因（弹框缺失/帧陈旧/周边变化/灰底匹配）；会话汇总新增按原因统计的授权拒绝次数，使 dispatched=0 可直接归因。",
+  "versionCode": 69,
+  "versionName": "1.5.38",
+  "publishedAt": "2026-11-28T15:13:59Z",
+  "changelog": "同步原版 2.5.6 的 110 个任务、2712 个步骤和 131 条服务器时间窗，补齐截图 OCR，升级保留本地脚本与用户设置。",
   "proxies": [
     "https://handsfree-download.zbh.workers.dev/?url=",
     "https://gh-proxy.com/",
@@ -13,8 +13,8 @@
     "https://gh.idayer.com/"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/handsfree-v1.5.37-code68/HandsFree/dist/HandsFree.apk",
-    "sha256": "4b6f32bf6842c4cb5fceefc90cb2ab2d9c8680d9517654197827e8088948f178",
-    "sizeBytes": 26160448
+    "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/handsfree-v1.5.38-code69/HandsFree/dist/HandsFree.apk",
+    "sha256": "e5160389607afd8377317cc420be8fecd0cd038aa6eaa0cf9024b878a690900b",
+    "sizeBytes": 26176481
   }
 }
