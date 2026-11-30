@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.zbh.handsfreeclone",
-  "versionCode": 69,
-  "versionName": "1.5.38",
-  "publishedAt": "2026-11-28T15:13:59Z",
-  "changelog": "同步原版 2.5.6 的 110 个任务、2712 个步骤和 131 条服务器时间窗，补齐截图 OCR，升级保留本地脚本与用户设置。",
+  "versionCode": 70,
+  "versionName": "1.5.39",
+  "publishedAt": "2026-11-30T06:36:39Z",
+  "changelog": "自动上报普通任务识别异常、独立商品扫描失败和无障碍启动拦截。补充抢购超时、重试和扫描取证，修正同一张商品卡片的 OCR 错名和无障碍提示。",
   "proxies": [
     "https://handsfree-download.zbh.workers.dev/?url=",
     "https://gh-proxy.com/",
@@ -13,8 +13,8 @@
     "https://gh.idayer.com/"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/handsfree-v1.5.38-code69/HandsFree/dist/HandsFree.apk",
-    "sha256": "e5160389607afd8377317cc420be8fecd0cd038aa6eaa0cf9024b878a690900b",
-    "sizeBytes": 26176481
+    "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/handsfree-v1.5.39-code70/HandsFree/dist/HandsFree.apk",
+    "sha256": "33a619f98c4ca70f29af047350efc0c2b7f57cf737f7d6dfdcab90e83e723e6c",
+    "sizeBytes": 26188868
   }
 }
