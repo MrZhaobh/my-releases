@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "code": 1003,
+  "name": "1.0.3",
+  "files": {
+    "mobile-v8a": {
+      "bytes": 5112606,
+      "sha256": "81103b6dc8fdd9e1d15586a80528464861ae5ff84f43c6098a6f6da8946eb863"
+    },
+    "tv-dual": {
+      "bytes": 5128628,
+      "sha256": "e209006c3c2fe34d4d64742a0639888ba88e1b704deb34f1d916cd3b39e82ab6"
+    },
+    "tv-v7a": {
+      "bytes": 5112168,
+      "sha256": "86e2638ddf7fa551ad337aa861c19e957909a0f86394cb1c4d13db61c0da0a5d"
+    },
+    "tv-v8a": {
+      "bytes": 5112618,
+      "sha256": "9bb315f407f73b74d50ea1a5a0811f38c7a96f5e85ce6cab0841a780d5efb85b"
+    }
+  }
+}
