@@ -1,9 +1,9 @@
 {
   "packageName": "com.mrzhaobh.multigravity",
-  "versionName": "1.3.9.4",
-  "versionCode": 10904,
-  "sha256": "143fdc99f54df3af6735967181d7d33f057c359abf5f2c7129fc3f4f08585a2f",
-  "sizeBytes": 11783860,
-  "notes": "手机侧栏默认展开最近 24 小时有更新、未读、运行中或待处理的置顶会话，含分支。其余置顶折叠到「其他置顶」，点击可展开。搜索或筛选时显示全部匹配项。32 项单元测试通过，未做真机验证。",
-  "url": "https://github.com/MrZhaobh/my-releases/releases/download/multigravityz-v1.3.9.4/MultigravityZ-1.3.9.4.apk"
+  "versionName": "1.3.9.5",
+  "versionCode": 10905,
+  "sha256": "efe1a1faf22af17c7f244d795d78dccf121cf1efff891287a4fca4bc1a834030",
+  "sizeBytes": 11783864,
+  "notes": "现在可以从手机聊天区中间或偏右的位置右滑打开侧边栏。短促右甩即可展开，拖动时可不松手反向拉回。保留原有关闭手势，横向滚动控件优先响应。34 项单元测试通过，未做真机验证。",
+  "url": "https://github.com/MrZhaobh/my-releases/releases/download/multigravityz-v1.3.9.5/MultigravityZ-1.3.9.5.apk"
 }
