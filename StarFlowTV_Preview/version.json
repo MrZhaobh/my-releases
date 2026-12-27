@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "code": 1003,
-  "name": "1.0.3",
+  "code": 1004,
+  "name": "1.0.4",
   "files": {
     "mobile-v8a": {
-      "bytes": 5112606,
-      "sha256": "81103b6dc8fdd9e1d15586a80528464861ae5ff84f43c6098a6f6da8946eb863"
+      "sha256": "b07d175ac2b3c85699448d73e1b5fa36f33d420f126c533f4e1a669be140f3a2",
+      "bytes": 5112606
     },
     "tv-dual": {
-      "bytes": 5128628,
-      "sha256": "e209006c3c2fe34d4d64742a0639888ba88e1b704deb34f1d916cd3b39e82ab6"
+      "sha256": "28b953e1ed4a688c19803310901fbef72ffc8a8044342007432811826b1f6c7b",
+      "bytes": 5128624
     },
     "tv-v7a": {
-      "bytes": 5112168,
-      "sha256": "86e2638ddf7fa551ad337aa861c19e957909a0f86394cb1c4d13db61c0da0a5d"
+      "sha256": "68436dc69126c9554e4bc0519d37dfc315c2bf50d64b87cd7d1644947bea0fec",
+      "bytes": 5112164
     },
     "tv-v8a": {
-      "bytes": 5112618,
-      "sha256": "9bb315f407f73b74d50ea1a5a0811f38c7a96f5e85ce6cab0841a780d5efb85b"
+      "sha256": "709b156fe973624ed001db194a6e125b8d51c1f3a65965e8173cdde4b07a09ee",
+      "bytes": 5112614
     }
   }
 }
