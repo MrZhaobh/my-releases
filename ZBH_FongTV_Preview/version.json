@@ -1,0 +1,71 @@
+{
+  "versionCode": 480,
+  "versionName": "3.4.133-Preview",
+  "publishedAt": "2026-12-27T10:55:24Z",
+  "changelog": "影视体验版首版，独立更新。新增首页续播、遥控焦点联动和手机端下载中播放。",
+  "minSupportedVersionCode": 480,
+  "tvShowDialog": true,
+  "proxies": [
+    "https://gh-proxy.com/",
+    "https://ghfast.top/",
+    "https://mirror.ghproxy.com/",
+    "https://gh.idayer.com/"
+  ],
+  "variants": {
+    "mobile": {
+      "v8a": {
+        "versionCode": 480,
+        "versionName": "3.4.133-Preview",
+        "changelog": "影视体验版首版，独立更新。新增首页续播、遥控焦点联动和手机端下载中播放。",
+        "urls": [
+          "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/mobile-v8a.apk?v=480"
+        ],
+        "github": "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/mobile-v8a.apk",
+        "gitee": "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/mobile-v8a.apk",
+        "sha256": "d2931a3666ace9e915e8fbdec0102c33cb508343de958ab52f0737c463ccbbc6",
+        "sizeMB": 31.18
+      }
+    },
+    "leanback": {
+      "dual": {
+        "versionCode": 480,
+        "versionName": "3.4.133-Preview",
+        "changelog": "影视体验版首版，独立更新。新增首页续播、遥控焦点联动和手机端下载中播放。",
+        "urls": [
+          "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-dual.apk?v=480"
+        ],
+        "github": "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-dual.apk",
+        "gitee": "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-dual.apk",
+        "sha256": "e21f03552e9006b509ddc45761972f9ccf077398cde53c0c7579d4409dff4d5b",
+        "sizeMB": 46.86
+      },
+      "v7a": {
+        "versionCode": 480,
+        "versionName": "3.4.133-Preview",
+        "changelog": "影视体验版首版，独立更新。新增首页续播、遥控焦点联动和手机端下载中播放。",
+        "urls": [
+          "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-v7a.apk?v=480"
+        ],
+        "github": "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-v7a.apk",
+        "gitee": "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-v7a.apk",
+        "sha256": "3e8e6b78dcf7e93c05e7280fb40a28151044142211e51083476e2e0bf028c2d1",
+        "sizeMB": 31.01
+      },
+      "v8a": {
+        "versionCode": 480,
+        "versionName": "3.4.133-Preview",
+        "changelog": "影视体验版首版，独立更新。新增首页续播、遥控焦点联动和手机端下载中播放。",
+        "urls": [
+          "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-v8a.apk?v=480"
+        ],
+        "github": "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-v8a.apk",
+        "gitee": "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/dist/leanback-v8a.apk",
+        "sha256": "b67aed47f97de4fae46678536646b45976c8ac35071c8e7a8e29b35fe6dc14e9",
+        "sizeMB": 31.15
+      }
+    }
+  },
+  "mirrors": {
+    "github": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV_Preview/version.json"
+  }
+}
