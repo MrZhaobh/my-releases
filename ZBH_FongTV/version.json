@@ -1,47 +1,47 @@
 {
-    "versionCode":  483,
-    "versionName":  "3.4.136-ZBH",
-    "publishedAt":  "2026-10-25T16:42:53Z",
-    "changelog":  "下载页改版:剧集文件夹化管理/整剧进度/删除确认;HLS可合并导出通用.ts并支持边下边播;新增系统下载引擎(App退出也继续下载,默认仍内置);播放中自动限速下载不抢带宽,夜间卡顿明显缓解;搜索与收藏支持跨站智能排序;多处稳定性修复",
-    "minSupportedVersionCode":  482,
-    "tvShowDialog":  false,
-    "proxies":  [
-                    "https://gh-proxy.com/",
-                    "https://ghfast.top/",
-                    "https://mirror.ghproxy.com/",
-                    "https://gh.idayer.com/"
-                ],
-    "variants":  {
-                     "leanback":  {
-                                      "v7a":  {
-                                                  "versionCode":  483,
-                                                  "versionName":  "3.4.136-ZBH",
-                                                  "changelog":  "下载页改版:剧集文件夹化管理/整剧进度/删除确认;HLS可合并导出通用.ts并支持边下边播;新增系统下载引擎(App退出也继续下载,默认仍内置);播放中自动限速下载不抢带宽,夜间卡顿明显缓解;搜索与收藏支持跨站智能排序;多处稳定性修复",
-                                                  "urls":  [
-                                                               "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk"
-                                                           ],
-                                                  "github":  "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk",
-                                                  "gitee":  "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk",
-                                                  "sha256":  "b73073e48f08dc9eaab55069f1c05abde784bd9bde8141ac3c4d85a9b30ade7c",
-                                                  "sizeMB":  31.13
-                                              }
-                                  },
-                     "mobile":  {
-                                    "v8a":  {
-                                                "versionCode":  483,
-                                                "versionName":  "3.4.136-ZBH",
-                                                "changelog":  "下载页改版:剧集文件夹化管理/整剧进度/删除确认;HLS可合并导出通用.ts并支持边下边播;新增系统下载引擎(App退出也继续下载,默认仍内置);播放中自动限速下载不抢带宽,夜间卡顿明显缓解;搜索与收藏支持跨站智能排序;多处稳定性修复",
-                                                "urls":  [
-                                                             "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk"
-                                                         ],
-                                                "github":  "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk",
-                                                "gitee":  "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk",
-                                                "sha256":  "70d995a35571b103c764f4298efee3c6abb2d0c8f2dbe9957ac178b9e3332b29",
-                                                "sizeMB":  31.3
-                                            }
-                                }
-                 },
-    "mirrors":  {
-                    "github":  "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/version.json"
-                }
+  "versionCode": 484,
+  "versionName": "3.4.137-ZBH",
+  "publishedAt": "2026-12-28T15:08:24Z",
+  "changelog": "TV 和移动版冷启动自动同步点播源，按远端顺序展示，保留上次选择，当前源下架后切换至首个未屏蔽源。优化 GitHub 源加载，遇到限流或故障自动切换镜像。新增跨源站换源入口，修复播放缓冲和换源失败反复重试问题。",
+  "minSupportedVersionCode": 483,
+  "tvShowDialog": false,
+  "proxies": [
+    "https://gh-proxy.com/",
+    "https://ghfast.top/",
+    "https://mirror.ghproxy.com/",
+    "https://gh.idayer.com/"
+  ],
+  "variants": {
+    "leanback": {
+      "v7a": {
+        "versionCode": 484,
+        "versionName": "3.4.137-ZBH",
+        "changelog": "TV 和移动版冷启动自动同步点播源，按远端顺序展示，保留上次选择，当前源下架后切换至首个未屏蔽源。优化 GitHub 源加载，遇到限流或故障自动切换镜像。新增跨源站换源入口，修复播放缓冲和换源失败反复重试问题。",
+        "urls": [
+          "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk"
+        ],
+        "github": "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk",
+        "gitee": "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk",
+        "sha256": "eabbed70cad4d724c4bbb4ddc110726c842b026c53504caa55091a148f5f057b",
+        "sizeMB": 31.02
+      }
+    },
+    "mobile": {
+      "v8a": {
+        "versionCode": 484,
+        "versionName": "3.4.137-ZBH",
+        "changelog": "TV 和移动版冷启动自动同步点播源，按远端顺序展示，保留上次选择，当前源下架后切换至首个未屏蔽源。优化 GitHub 源加载，遇到限流或故障自动切换镜像。新增跨源站换源入口，修复播放缓冲和换源失败反复重试问题。",
+        "urls": [
+          "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk"
+        ],
+        "github": "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk",
+        "gitee": "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk",
+        "sha256": "ba31263aae5fb1dfc6230303e89f070236c1ee5900380ab1ae44c2cf6e7e9f7c",
+        "sizeMB": 31.19
+      }
+    }
+  },
+  "mirrors": {
+    "github": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/version.json"
+  }
 }
