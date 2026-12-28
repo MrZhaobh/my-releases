@@ -1,9 +1,9 @@
 {
-  "versionCode": 484,
-  "versionName": "3.4.137-ZBH",
-  "publishedAt": "2026-12-28T15:08:24Z",
-  "changelog": "TV 和移动版冷启动自动同步点播源，按远端顺序展示，保留上次选择，当前源下架后切换至首个未屏蔽源。优化 GitHub 源加载，遇到限流或故障自动切换镜像。新增跨源站换源入口，修复播放缓冲和换源失败反复重试问题。",
-  "minSupportedVersionCode": 483,
+  "versionCode": 485,
+  "versionName": "3.4.138-ZBH",
+  "publishedAt": "2026-12-28T16:39:48Z",
+  "changelog": "优化 TV 和移动版 GitHub 源加载，预置镜像失效时自动切换，增强 Spider 插件下载完整性校验",
+  "minSupportedVersionCode": 484,
   "tvShowDialog": false,
   "proxies": [
     "https://gh-proxy.com/",
@@ -14,29 +14,29 @@
   "variants": {
     "leanback": {
       "v7a": {
-        "versionCode": 484,
-        "versionName": "3.4.137-ZBH",
-        "changelog": "TV 和移动版冷启动自动同步点播源，按远端顺序展示，保留上次选择，当前源下架后切换至首个未屏蔽源。优化 GitHub 源加载，遇到限流或故障自动切换镜像。新增跨源站换源入口，修复播放缓冲和换源失败反复重试问题。",
+        "versionCode": 485,
+        "versionName": "3.4.138-ZBH",
+        "changelog": "优化 TV 和移动版 GitHub 源加载，预置镜像失效时自动切换，增强 Spider 插件下载完整性校验",
         "urls": [
           "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk"
         ],
         "github": "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk",
         "gitee": "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/leanback-v7a.apk",
-        "sha256": "eabbed70cad4d724c4bbb4ddc110726c842b026c53504caa55091a148f5f057b",
-        "sizeMB": 31.02
+        "sha256": "9f3a28d79c8f262797b5c1d6f4988835cbe60e45784b3655b91d6b82d8dbf7e0",
+        "sizeMB": 31.03
       }
     },
     "mobile": {
       "v8a": {
-        "versionCode": 484,
-        "versionName": "3.4.137-ZBH",
-        "changelog": "TV 和移动版冷启动自动同步点播源，按远端顺序展示，保留上次选择，当前源下架后切换至首个未屏蔽源。优化 GitHub 源加载，遇到限流或故障自动切换镜像。新增跨源站换源入口，修复播放缓冲和换源失败反复重试问题。",
+        "versionCode": 485,
+        "versionName": "3.4.138-ZBH",
+        "changelog": "优化 TV 和移动版 GitHub 源加载，预置镜像失效时自动切换，增强 Spider 插件下载完整性校验",
         "urls": [
           "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk"
         ],
         "github": "https://gh-proxy.com/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk",
         "gitee": "https://ghfast.top/https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_FongTV/dist/mobile-v8a.apk",
-        "sha256": "ba31263aae5fb1dfc6230303e89f070236c1ee5900380ab1ae44c2cf6e7e9f7c",
+        "sha256": "c64c4c3e794b536ae5076066e559f5eac1293df6050718e16f5e8186cd869089",
         "sizeMB": 31.19
       }
     }
