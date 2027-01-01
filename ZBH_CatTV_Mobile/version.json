@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 342,
-  "versionName": "1.5.4-ZBH.2",
-  "publishedAt": "2027-01-01T17:22:10Z",
-  "changelog": "1. 精简原生无关入口（赞赏/联系与反馈/公告中心/免责弹窗），保留个人 Gitee 源与 my-releases 自动更新并移除失效代理\n2. 搜索与自动换源候选直连/秒播优先，网盘与需登录站点后置；接入 GitHub 多镜像自动回退\n3. 增强播放失败与历史续播自动换源（最多重试 4 源，兼容 changeable=0 站点）+ 全屏选集抽屉原生样式手动换源，严格保持当前集数与播放进度不归零",
+  "versionCode": 343,
+  "versionName": "1.5.4-ZBH.3",
+  "publishedAt": "2027-01-01T19:00:08Z",
+  "changelog": "1. 新增多用户隔离历史同步（NAS 优先 + 可选 GitHub Gist 并行兜底，零内置私网配置）：支持创建独立空间、6 位配对码/二维码手机与 TV 互配、已配对设备列表改名与踢出、增量进度与删除墓碑合并\n2. 新增跨设备双向配置迁移：同 WiFi 主动打开迁移页即刻发现，经 4 位核验码与接收端手动「允许」同步（含跨空间防串号拦截），跨网段支持二维码与口令互通\n3. 新增手机端离线下载（CatTV 原生视觉风格）：详情页批量选集缓存、MP4/HLS 断点续传与后台保活、按剧分组管理、本地秒开与 HLS 边下边播",
   "proxies": [
     "https://gh-proxy.com/",
     "https://gh-proxy.org/"
@@ -12,13 +12,13 @@
     "mobile": {
       "v8a": {
         "packageName": "com.mrzhaobh.cattv.mobile",
-        "versionCode": 342,
-        "versionName": "1.5.4-ZBH.2",
-        "changelog": "1. 精简原生无关入口（赞赏/联系与反馈/公告中心/免责弹窗），保留个人 Gitee 源与 my-releases 自动更新并移除失效代理\n2. 搜索与自动换源候选直连/秒播优先，网盘与需登录站点后置；接入 GitHub 多镜像自动回退\n3. 增强播放失败与历史续播自动换源（最多重试 4 源，兼容 changeable=0 站点）+ 全屏选集抽屉原生样式手动换源，严格保持当前集数与播放进度不归零",
+        "versionCode": 343,
+        "versionName": "1.5.4-ZBH.3",
+        "changelog": "1. 新增多用户隔离历史同步（NAS 优先 + 可选 GitHub Gist 并行兜底，零内置私网配置）：支持创建独立空间、6 位配对码/二维码手机与 TV 互配、已配对设备列表改名与踢出、增量进度与删除墓碑合并\n2. 新增跨设备双向配置迁移：同 WiFi 主动打开迁移页即刻发现，经 4 位核验码与接收端手动「允许」同步（含跨空间防串号拦截），跨网段支持二维码与口令互通\n3. 新增手机端离线下载（CatTV 原生视觉风格）：详情页批量选集缓存、MP4/HLS 断点续传与后台保活、按剧分组管理、本地秒开与 HLS 边下边播",
         "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/mobile-v8a.apk",
-        "sha256": "5a64ef6a848b2af7190a3bdb4e6f876b0a67dc4d3b6a43c456a3c5c9c002aada",
-        "size": 58085762,
-        "sizeMB": 55.39
+        "sha256": "ceb40f21d12d9e8af85ddc13933173db99f25c695eb92c6ba0d8f3dc3c439d5d",
+        "size": 58264986,
+        "sizeMB": 55.57
       }
     }
   }
