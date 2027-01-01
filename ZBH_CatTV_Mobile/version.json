@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "versionCode": 341,
+  "versionName": "1.5.4-ZBH.1",
+  "publishedAt": "2027-01-01T15:25:39Z",
+  "changelog": "CatTV 1.5.4 手机端首版：全量移植手机端界面与播放内核，支持自动拉取 Gitee 源.txt 与个人发布仓自动更新",
+  "proxies": [
+    "https://gh-proxy.com/",
+    "https://ghfast.top/",
+    "https://gh-proxy.org/"
+  ],
+  "variants": {
+    "mobile": {
+      "v8a": {
+        "packageName": "com.mrzhaobh.cattv.mobile",
+        "versionCode": 341,
+        "versionName": "1.5.4-ZBH.1",
+        "changelog": "CatTV 1.5.4 手机端首版：全量移植手机端界面与播放内核，支持自动拉取 Gitee 源.txt 与个人发布仓自动更新",
+        "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/mobile-v8a.apk",
+        "sha256": "706c77115316ccceae0474d9fa20a7da0068a5bda7503fed028ec74b15fd6ad1",
+        "size": 58067398,
+        "sizeMB": 55.38
+      }
+    }
+  }
+}
