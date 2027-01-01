@@ -1,25 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 341,
-  "versionName": "1.5.4-ZBH.1",
-  "publishedAt": "2027-01-01T15:25:39Z",
-  "changelog": "CatTV 1.5.4 手机端首版：全量移植手机端界面与播放内核，支持自动拉取 Gitee 源.txt 与个人发布仓自动更新",
+  "versionCode": 342,
+  "versionName": "1.5.4-ZBH.2",
+  "publishedAt": "2027-01-01T17:22:10Z",
+  "changelog": "1. 精简原生无关入口（赞赏/联系与反馈/公告中心/免责弹窗），保留个人 Gitee 源与 my-releases 自动更新并移除失效代理\n2. 搜索与自动换源候选直连/秒播优先，网盘与需登录站点后置；接入 GitHub 多镜像自动回退\n3. 增强播放失败与历史续播自动换源（最多重试 4 源，兼容 changeable=0 站点）+ 全屏选集抽屉原生样式手动换源，严格保持当前集数与播放进度不归零",
   "proxies": [
     "https://gh-proxy.com/",
-    "https://ghfast.top/",
     "https://gh-proxy.org/"
   ],
   "variants": {
     "mobile": {
       "v8a": {
         "packageName": "com.mrzhaobh.cattv.mobile",
-        "versionCode": 341,
-        "versionName": "1.5.4-ZBH.1",
-        "changelog": "CatTV 1.5.4 手机端首版：全量移植手机端界面与播放内核，支持自动拉取 Gitee 源.txt 与个人发布仓自动更新",
+        "versionCode": 342,
+        "versionName": "1.5.4-ZBH.2",
+        "changelog": "1. 精简原生无关入口（赞赏/联系与反馈/公告中心/免责弹窗），保留个人 Gitee 源与 my-releases 自动更新并移除失效代理\n2. 搜索与自动换源候选直连/秒播优先，网盘与需登录站点后置；接入 GitHub 多镜像自动回退\n3. 增强播放失败与历史续播自动换源（最多重试 4 源，兼容 changeable=0 站点）+ 全屏选集抽屉原生样式手动换源，严格保持当前集数与播放进度不归零",
         "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/mobile-v8a.apk",
-        "sha256": "706c77115316ccceae0474d9fa20a7da0068a5bda7503fed028ec74b15fd6ad1",
-        "size": 58067398,
-        "sizeMB": 55.38
+        "sha256": "5a64ef6a848b2af7190a3bdb4e6f876b0a67dc4d3b6a43c456a3c5c9c002aada",
+        "size": 58085762,
+        "sizeMB": 55.39
       }
     }
   }
