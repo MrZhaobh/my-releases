@@ -1,24 +1,38 @@
 {
   "schema": 1,
-  "versionCode": 68,
-  "versionName": "1.3.2-ZBH.2",
-  "publishedAt": "2027-01-01T18:30:46Z",
-  "changelog": "1. CatTV TV 独立定制首版（仅 armeabi-v7a），内置 Gitee 个人源自动拉取与 ZbhConfig 精简开关\n2. 接入个人发布仓 ZBH_CatTV_TV 四路清单自动更新（支持静默后台下载校验与遥控器手动检查）\n3. 移植搜索直连/秒播优先、GitHub 多镜像回退与 4 源自动换源保集保进度（兼容 changeable=0 站点）\n4. 新增多用户隔离历史同步（NAS 优先 + 可选 GitHub Gist 并行兜底，零硬编码私网配置）与同局域网主动授权/二维码双向配置迁移",
+  "versionCode": 69,
+  "versionName": "1.3.2-ZBH.3",
+  "publishedAt": "2027-01-02T00:40:47Z",
+  "changelog": "1. 更新加速节点扩容至 7 个实测高速镜像（共 8 条下载线路 / 9 条清单线路）; 2. 新增 ZBHDP1 增量差分更新与自动全量兜底; 3. 坚持建议更新不强更，保留 TV 端默认后台静默下载校验后首页提醒（稍后下次再提醒）",
   "proxies": [
     "https://gh-proxy.com/",
-    "https://gh-proxy.org/"
+    "https://gh-proxy.org/",
+    "https://fastgit.cc/",
+    "https://edgeone.gh-proxy.org/",
+    "https://hk.gh-proxy.org/",
+    "https://cdn.gh-proxy.org/",
+    "https://ghproxy.net/"
   ],
   "variants": {
     "tv": {
       "v7a": {
         "packageName": "com.mrzhaobh.cattv.tv",
-        "versionCode": 68,
-        "versionName": "1.3.2-ZBH.2",
-        "changelog": "1. CatTV TV 独立定制首版（仅 armeabi-v7a），内置 Gitee 个人源自动拉取与 ZbhConfig 精简开关\n2. 接入个人发布仓 ZBH_CatTV_TV 四路清单自动更新（支持静默后台下载校验与遥控器手动检查）\n3. 移植搜索直连/秒播优先、GitHub 多镜像回退与 4 源自动换源保集保进度（兼容 changeable=0 站点）\n4. 新增多用户隔离历史同步（NAS 优先 + 可选 GitHub Gist 并行兜底，零硬编码私网配置）与同局域网主动授权/二维码双向配置迁移",
+        "versionCode": 69,
+        "versionName": "1.3.2-ZBH.3",
+        "changelog": "1. 更新加速节点扩容至 7 个实测高速镜像（共 8 条下载线路 / 9 条清单线路）; 2. 新增 ZBHDP1 增量差分更新与自动全量兜底; 3. 坚持建议更新不强更，保留 TV 端默认后台静默下载校验后首页提醒（稍后下次再提醒）",
         "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_TV/dist/tv-v7a.apk",
-        "sha256": "de176659cbce71078bf26bb3ea366a9c354410ca0adec5e50675001c39b6fc94",
-        "size": 25539396,
-        "sizeMB": 24.36
+        "sha256": "519167bbe87e623ae8f2aa3e1ebd31f8ca57da37291f9e5d93c6b76afba95b7d",
+        "size": 25541220,
+        "sizeMB": 24.36,
+        "patches": [
+          {
+            "fromVersionCode": 68,
+            "fromSha256": "de176659cbce71078bf26bb3ea366a9c354410ca0adec5e50675001c39b6fc94",
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_TV/dist/patches/from-68-to-69.zbhpatch",
+            "sha256": "67246589623aae5ef768594c41b0625a39cc7a77131862b7c7f97688448ba148",
+            "size": 6821391
+          }
+        ]
       }
     }
   }
