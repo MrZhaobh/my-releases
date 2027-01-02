@@ -1,24 +1,52 @@
 {
   "schema": 1,
-  "versionCode": 344,
-  "versionName": "1.5.4-ZBH.4",
-  "publishedAt": "2027-01-02T00:16:15Z",
-  "changelog": "1. 多用户历史同步支持同时配置 Cloudflare 公网地址与局域网/Tailscale 内网地址（自动识别私有网段、Tailscale 100.64/10 与 .ts.net）\n2. 双地址均配置时优先 1.8 秒短超时直连内网，在外不可达自动无缝回退 Cloudflare 公网，设置页支持随时修改地址与一键测通两条线路\n3. 跨设备配置迁移（局域网一键授权与二维码/口令）自动携带双地址并向后兼容旧版迁移码",
+  "versionCode": 345,
+  "versionName": "1.5.4-ZBH.5",
+  "publishedAt": "2027-01-02T00:36:51Z",
+  "changelog": "1. 更新加速节点扩容至 7 个实测高速镜像（共 8 条下载线路 / 9 条清单线路）; 2. 新增 ZBHDP1 增量差分更新与自动全量兜底; 3. 坚持建议更新不强更并默认向后兼容老版本",
   "proxies": [
     "https://gh-proxy.com/",
-    "https://gh-proxy.org/"
+    "https://gh-proxy.org/",
+    "https://fastgit.cc/",
+    "https://edgeone.gh-proxy.org/",
+    "https://hk.gh-proxy.org/",
+    "https://cdn.gh-proxy.org/",
+    "https://ghproxy.net/"
   ],
   "variants": {
     "mobile": {
       "v8a": {
         "packageName": "com.mrzhaobh.cattv.mobile",
-        "versionCode": 344,
-        "versionName": "1.5.4-ZBH.4",
-        "changelog": "1. 多用户历史同步支持同时配置 Cloudflare 公网地址与局域网/Tailscale 内网地址（自动识别私有网段、Tailscale 100.64/10 与 .ts.net）\n2. 双地址均配置时优先 1.8 秒短超时直连内网，在外不可达自动无缝回退 Cloudflare 公网，设置页支持随时修改地址与一键测通两条线路\n3. 跨设备配置迁移（局域网一键授权与二维码/口令）自动携带双地址并向后兼容旧版迁移码",
+        "versionCode": 345,
+        "versionName": "1.5.4-ZBH.5",
+        "changelog": "1. 更新加速节点扩容至 7 个实测高速镜像（共 8 条下载线路 / 9 条清单线路）; 2. 新增 ZBHDP1 增量差分更新与自动全量兜底; 3. 坚持建议更新不强更并默认向后兼容老版本",
         "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/mobile-v8a.apk",
-        "sha256": "979fe42a9686e1d9a2c258a3e0021abe053fbb43173bcc7c8451c9e67b6bed15",
-        "size": 58276566,
-        "sizeMB": 55.58
+        "sha256": "7a80f9f501afb479bbd18c7cb9a84528d1459d16461bcdb5be8c6d24409c06d7",
+        "size": 58281790,
+        "sizeMB": 55.58,
+        "patches": [
+          {
+            "fromVersionCode": 344,
+            "fromSha256": "979fe42a9686e1d9a2c258a3e0021abe053fbb43173bcc7c8451c9e67b6bed15",
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-344-to-345.zbhpatch",
+            "sha256": "066be3584bbaee4f57ae237b8370078f72fba1dfa1e53909ac2e0beb3ae96073",
+            "size": 9025974
+          },
+          {
+            "fromVersionCode": 343,
+            "fromSha256": "ceb40f21d12d9e8af85ddc13933173db99f25c695eb92c6ba0d8f3dc3c439d5d",
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-343-to-345.zbhpatch",
+            "sha256": "7022ffaf0b6b060c5fcf1932380134b249d3f3ed4f67e8f6f81e2feb27177f82",
+            "size": 9026121
+          },
+          {
+            "fromVersionCode": 342,
+            "fromSha256": "5a64ef6a848b2af7190a3bdb4e6f876b0a67dc4d3b6a43c456a3c5c9c002aada",
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-342-to-345.zbhpatch",
+            "sha256": "cf93ac52b24ca47b8aa0d4fc9a5c07cffa3e3891cabedc68e764a045130c6293",
+            "size": 8976855
+          }
+        ]
       }
     }
   }
