@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 343,
-  "versionName": "1.5.4-ZBH.3",
-  "publishedAt": "2027-01-01T19:00:08Z",
-  "changelog": "1. 新增多用户隔离历史同步（NAS 优先 + 可选 GitHub Gist 并行兜底，零内置私网配置）：支持创建独立空间、6 位配对码/二维码手机与 TV 互配、已配对设备列表改名与踢出、增量进度与删除墓碑合并\n2. 新增跨设备双向配置迁移：同 WiFi 主动打开迁移页即刻发现，经 4 位核验码与接收端手动「允许」同步（含跨空间防串号拦截），跨网段支持二维码与口令互通\n3. 新增手机端离线下载（CatTV 原生视觉风格）：详情页批量选集缓存、MP4/HLS 断点续传与后台保活、按剧分组管理、本地秒开与 HLS 边下边播",
+  "versionCode": 344,
+  "versionName": "1.5.4-ZBH.4",
+  "publishedAt": "2027-01-02T00:16:15Z",
+  "changelog": "1. 多用户历史同步支持同时配置 Cloudflare 公网地址与局域网/Tailscale 内网地址（自动识别私有网段、Tailscale 100.64/10 与 .ts.net）\n2. 双地址均配置时优先 1.8 秒短超时直连内网，在外不可达自动无缝回退 Cloudflare 公网，设置页支持随时修改地址与一键测通两条线路\n3. 跨设备配置迁移（局域网一键授权与二维码/口令）自动携带双地址并向后兼容旧版迁移码",
   "proxies": [
     "https://gh-proxy.com/",
     "https://gh-proxy.org/"
@@ -12,13 +12,13 @@
     "mobile": {
       "v8a": {
         "packageName": "com.mrzhaobh.cattv.mobile",
-        "versionCode": 343,
-        "versionName": "1.5.4-ZBH.3",
-        "changelog": "1. 新增多用户隔离历史同步（NAS 优先 + 可选 GitHub Gist 并行兜底，零内置私网配置）：支持创建独立空间、6 位配对码/二维码手机与 TV 互配、已配对设备列表改名与踢出、增量进度与删除墓碑合并\n2. 新增跨设备双向配置迁移：同 WiFi 主动打开迁移页即刻发现，经 4 位核验码与接收端手动「允许」同步（含跨空间防串号拦截），跨网段支持二维码与口令互通\n3. 新增手机端离线下载（CatTV 原生视觉风格）：详情页批量选集缓存、MP4/HLS 断点续传与后台保活、按剧分组管理、本地秒开与 HLS 边下边播",
+        "versionCode": 344,
+        "versionName": "1.5.4-ZBH.4",
+        "changelog": "1. 多用户历史同步支持同时配置 Cloudflare 公网地址与局域网/Tailscale 内网地址（自动识别私有网段、Tailscale 100.64/10 与 .ts.net）\n2. 双地址均配置时优先 1.8 秒短超时直连内网，在外不可达自动无缝回退 Cloudflare 公网，设置页支持随时修改地址与一键测通两条线路\n3. 跨设备配置迁移（局域网一键授权与二维码/口令）自动携带双地址并向后兼容旧版迁移码",
         "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/mobile-v8a.apk",
-        "sha256": "ceb40f21d12d9e8af85ddc13933173db99f25c695eb92c6ba0d8f3dc3c439d5d",
-        "size": 58264986,
-        "sizeMB": 55.57
+        "sha256": "979fe42a9686e1d9a2c258a3e0021abe053fbb43173bcc7c8451c9e67b6bed15",
+        "size": 58276566,
+        "sizeMB": 55.58
       }
     }
   }
