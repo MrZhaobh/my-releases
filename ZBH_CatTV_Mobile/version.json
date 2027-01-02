@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 346,
-  "versionName": "1.5.4-ZBH.6",
-  "publishedAt": "2027-01-02T01:26:43Z",
-  "changelog": "1. 「多端同步」升级为一级独立入口并按 3 组卡片清晰分层，隐藏无对端的老版扫码同步; 2. 合并配对码与配置迁移为「同网互传与配对」，支持无 NAS/Gist 局域网一次性无损同步观影历史; 3. 修复同步状态竖排挤压与 Gist 启停开关/二次确认清除，优化离线下载选集固定底栏、批量暂停继续与防误删确认",
+  "versionCode": 347,
+  "versionName": "1.5.4-ZBH.7",
+  "publishedAt": "2027-01-02T03:05:15Z",
+  "changelog": "1. 更新前并发竞速并按延迟从快到慢自动接力，支持动态合并云端代理节点; 2. 下载中新增慢速/断流自动切代理（<150KB/s 或 5s 断流自动切换，末尾线路不误杀）; 3. 根治缓存旧清单校验失败（进页静默刷新 + 校验不匹配自动拉最新清单重试）; 4. 应用更新页常驻直链复制区与竞速 Top 3 线路（1/2/3）选线",
   "proxies": [
     "https://gh-proxy.com/",
     "https://gh-proxy.org/",
@@ -17,34 +17,34 @@
     "mobile": {
       "v8a": {
         "packageName": "com.mrzhaobh.cattv.mobile",
-        "versionCode": 346,
-        "versionName": "1.5.4-ZBH.6",
-        "changelog": "1. 「多端同步」升级为一级独立入口并按 3 组卡片清晰分层，隐藏无对端的老版扫码同步; 2. 合并配对码与配置迁移为「同网互传与配对」，支持无 NAS/Gist 局域网一次性无损同步观影历史; 3. 修复同步状态竖排挤压与 Gist 启停开关/二次确认清除，优化离线下载选集固定底栏、批量暂停继续与防误删确认",
+        "versionCode": 347,
+        "versionName": "1.5.4-ZBH.7",
+        "changelog": "1. 更新前并发竞速并按延迟从快到慢自动接力，支持动态合并云端代理节点; 2. 下载中新增慢速/断流自动切代理（<150KB/s 或 5s 断流自动切换，末尾线路不误杀）; 3. 根治缓存旧清单校验失败（进页静默刷新 + 校验不匹配自动拉最新清单重试）; 4. 应用更新页常驻直链复制区与竞速 Top 3 线路（1/2/3）选线",
         "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/mobile-v8a.apk",
-        "sha256": "f3e4965ff5a599329d0c519d8c9bd904d1efe03990dd1a2c308fa179e2193609",
-        "size": 58311842,
-        "sizeMB": 55.61,
+        "sha256": "6d5bbff3e81aa6de223ee38ba203553627649df1ff6c252937ec34fdee586e60",
+        "size": 58331410,
+        "sizeMB": 55.63,
         "patches": [
+          {
+            "fromVersionCode": 346,
+            "fromSha256": "f3e4965ff5a599329d0c519d8c9bd904d1efe03990dd1a2c308fa179e2193609",
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-346-to-347.zbhpatch",
+            "sha256": "0a1ee4a69fd37df9a3c18dab3684ad0ec1e6486e5bef0aebc8f160fbb972770a",
+            "size": 9072145
+          },
           {
             "fromVersionCode": 345,
             "fromSha256": "7a80f9f501afb479bbd18c7cb9a84528d1459d16461bcdb5be8c6d24409c06d7",
-            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-345-to-346.zbhpatch",
-            "sha256": "c78b728343cbad627945b610b36de0e9c3296a501d0cb3a3540b23a34e963fd3",
-            "size": 9053665
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-345-to-347.zbhpatch",
+            "sha256": "1c83e0c8fef8a625ed31f35b3fa52693e480012bca824d8c97cdd685543a49f8",
+            "size": 9031155
           },
           {
             "fromVersionCode": 344,
             "fromSha256": "979fe42a9686e1d9a2c258a3e0021abe053fbb43173bcc7c8451c9e67b6bed15",
-            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-344-to-346.zbhpatch",
-            "sha256": "6d19a9cad19bd5a1875801b969eea943e00e02821703c8b074bcaf903bf33d71",
-            "size": 9053663
-          },
-          {
-            "fromVersionCode": 343,
-            "fromSha256": "ceb40f21d12d9e8af85ddc13933173db99f25c695eb92c6ba0d8f3dc3c439d5d",
-            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-343-to-346.zbhpatch",
-            "sha256": "8e512003ba4a58ec52a3586da6c48d849945291d19269720ee17fab0b55d4d11",
-            "size": 9053200
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_Mobile/dist/patches/from-344-to-347.zbhpatch",
+            "sha256": "ae631f3381328afe0504d77c2be9f5d4b8c9f8c392af4ce650d01f688fdb1787",
+            "size": 9072354
           }
         ]
       }
