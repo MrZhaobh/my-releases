@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 70,
-  "versionName": "1.3.2-ZBH.4",
-  "publishedAt": "2027-01-02T01:29:47Z",
-  "changelog": "1. 精简「多端历史同步」入口，合并配对码与同网互传并对齐手机端 3 层心智; 2. 新增无 NAS/Gist 局域网一次性无损观影历史互传（最多 500 条）; 3. 兼容手机端双地址迁移载荷中的内网地址自动回退",
+  "versionCode": 71,
+  "versionName": "1.3.2-ZBH.5",
+  "publishedAt": "2027-01-02T03:08:39Z",
+  "changelog": "1. TV 端下载前新增并发竞速测速（告别等待直连超时），支持动态合并云端代理节点; 2. 下载中新增慢速/断流自动切代理（<150KB/s 或 5s 断流自动切换，末尾线路不误杀）; 3. 过期清单遇 404/大小/SHA 校验不匹配自动刷新最新版重试",
   "proxies": [
     "https://gh-proxy.com/",
     "https://gh-proxy.org/",
@@ -17,27 +17,34 @@
     "tv": {
       "v7a": {
         "packageName": "com.mrzhaobh.cattv.tv",
-        "versionCode": 70,
-        "versionName": "1.3.2-ZBH.4",
-        "changelog": "1. 精简「多端历史同步」入口，合并配对码与同网互传并对齐手机端 3 层心智; 2. 新增无 NAS/Gist 局域网一次性无损观影历史互传（最多 500 条）; 3. 兼容手机端双地址迁移载荷中的内网地址自动回退",
+        "versionCode": 71,
+        "versionName": "1.3.2-ZBH.5",
+        "changelog": "1. TV 端下载前新增并发竞速测速（告别等待直连超时），支持动态合并云端代理节点; 2. 下载中新增慢速/断流自动切代理（<150KB/s 或 5s 断流自动切换，末尾线路不误杀）; 3. 过期清单遇 404/大小/SHA 校验不匹配自动刷新最新版重试",
         "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_TV/dist/tv-v7a.apk",
-        "sha256": "2a052a9d7d60a7e86cff7b557a3dbd2f510c9f2279df3a98c9582bca9ef6da4d",
-        "size": 25539908,
-        "sizeMB": 24.36,
+        "sha256": "664cb8fd2867037ef22a2df3be16f2ccb70abd77e201c7fb40710b1ec9306a08",
+        "size": 25556464,
+        "sizeMB": 24.37,
         "patches": [
+          {
+            "fromVersionCode": 70,
+            "fromSha256": "2a052a9d7d60a7e86cff7b557a3dbd2f510c9f2279df3a98c9582bca9ef6da4d",
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_TV/dist/patches/from-70-to-71.zbhpatch",
+            "sha256": "972b32c37993e287cfbddaff20dd3cf282c6b347c82a4e763f43951a9f642c13",
+            "size": 6835556
+          },
           {
             "fromVersionCode": 69,
             "fromSha256": "519167bbe87e623ae8f2aa3e1ebd31f8ca57da37291f9e5d93c6b76afba95b7d",
-            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_TV/dist/patches/from-69-to-70.zbhpatch",
-            "sha256": "11edc54ed08e92d4b2845ecd2692429418ae6e0e427431113fdc6a1ecf774735",
-            "size": 6854039
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_TV/dist/patches/from-69-to-71.zbhpatch",
+            "sha256": "5a41b34c461f1c40387b95e61f22b0dd2f0818538ef27bb74eef5f7d9619f74c",
+            "size": 6869343
           },
           {
             "fromVersionCode": 68,
             "fromSha256": "de176659cbce71078bf26bb3ea366a9c354410ca0adec5e50675001c39b6fc94",
-            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_TV/dist/patches/from-68-to-70.zbhpatch",
-            "sha256": "56e0c1c2034f0b236c29e942ddb949704e2c6c3e2304d12965bfc92e0f2284be",
-            "size": 6854707
+            "url": "https://raw.githubusercontent.com/MrZhaobh/my-releases/main/ZBH_CatTV_TV/dist/patches/from-68-to-71.zbhpatch",
+            "sha256": "842e2d0f79752a3143fc83cf523110d50ed7a1dd092ba39bb3313c0e86eef126",
+            "size": 6869995
           }
         ]
       }
